@@ -63,7 +63,7 @@ int main() {
     int vid2;
 
     // Вместо NIK введите ваш ник ->
-    string name = "Astr1xx";
+    string name = "NIK";
     //--------------------------------
     if (!fs::exists(path)) {
         fs::create_directories(path);

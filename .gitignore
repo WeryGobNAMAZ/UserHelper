@@ -1,0 +1,19 @@
+# Файлы сборки CLion и CMake
+cmake-build-debug/
+.idea/
+CMakeLists.txt.user
+
+# Скомпилированные и отладочные файлы
+*.exe
+*.obj
+*.o
+*.dll
+*.so
+*.dylib
+*.pdb    
+*.ilk     
+*.tlog    
+
+# Временные файлы ОС
+.DS_Store
+Thumbs.db

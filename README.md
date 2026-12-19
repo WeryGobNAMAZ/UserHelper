@@ -23,24 +23,24 @@
 
 \### Главное меню
 
-<img src="images/Startcon.png" width="500">
+<img src="images/Startcon.png" width="60%">
 
 
 
 \### Добавление конфига
-<img src="images/Createcon.png" width="500">
+<img src="images/Createcon.png" width="60%">
 
 
 
 \### Удаление конфига
 
-<img src="images/Deletecon.png" width="500">
+<img src="images/Deletecon.png" width="60%">
 
 
 
 \### Пример работы
 
-<img src="images/Startcon.png" width="500">
+<img src="images/Startcon.png" width="60%">
 
 
 

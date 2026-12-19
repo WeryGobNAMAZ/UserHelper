@@ -17,29 +17,29 @@
 
 
 
-\## Пример использования:
+## Пример использования:
 
 
 
-\### Главное меню
+### Главное меню
 
-<img src="images/Startcon.png" width="60%">
+<img src="images/mainMenu.png" width="60%">
 
 
 
-\### Добавление конфига
+### Добавление конфига
 
 <img src="images/Createcon.png" width="60%">
 
 
 
-\### Удаление конфига
+### Удаление конфига
 
 <img src="images/Deletecon.png" width="60%">
 
 
 
-\### Пример работы
+### Пример работы
 
 <img src="images/Startcon.png" width="60%">
 
